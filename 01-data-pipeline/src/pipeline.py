@@ -12,6 +12,7 @@ print(df.shape)
 print("\nColumns:")
 print(df.columns)
 
+
 print("\nData types:")
 print(df.dtypes)
 
